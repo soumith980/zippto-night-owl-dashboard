@@ -1,0 +1,20 @@
+[theme]
+base = "dark"
+primaryColor = "#0C766C"
+backgroundColor = "#101D32"
+secondaryBackgroundColor = "#1D304B"
+textColor = "#F3F6FA"
+borderColor = "#334A66"
+codeBackgroundColor = "#172942"
+font = "sans-serif"
+baseFontSize = 14
+metricValueFontSize = "2rem"
+showSidebarBorder = true
+chartCategoricalColors = ["#4C9BE8", "#A78BFA", "#22C6B0", "#28C99A", "#F3B64B", "#F06B70"]
+
+[theme.dark]
+backgroundColor = "#101D32"
+secondaryBackgroundColor = "#1D304B"
+textColor = "#F3F6FA"
+borderColor = "#334A66"
+chartCategoricalColors = ["#4C9BE8", "#A78BFA", "#22C6B0", "#28C99A", "#F3B64B", "#F06B70"]

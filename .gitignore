@@ -1,0 +1,53 @@
+# Python environments and generated files
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local secrets and credentials
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+.streamlit/secrets.toml
+**/secrets.toml
+*credential*
+*password*
+*.pem
+*.key
+*.p12
+
+# Private datasets and generated analyses
+/data/
+**/data/
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.feather
+*.sqlite
+*.sqlite3
+*.db
+*.pkl
+*.pdf
+**/cost_sheet.json
+**/data_validation_report.md
+
+# Temporary/editor/OS files
+*.log
+*.tmp
+*.bak
+*.swp
+~$*
+.DS_Store
+Thumbs.db
